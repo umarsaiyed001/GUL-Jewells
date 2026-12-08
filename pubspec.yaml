@@ -1,0 +1,48 @@
+
+name: jewellery_project
+description: "GUL JEWELS Premium Jewellery App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI / Icons
+  cupertino_icons: ^1.0.8
+
+  # Local Storage
+  shared_preferences: ^2.5.3
+
+  # Firebase
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.7.0
+  cloud_firestore: ^6.10.0
+  firebase_storage: ^13.6.0
+
+  # Image Picker
+  image_picker: ^1.1.2
+
+  # PDF Invoice / Bill
+  pdf: ^3.13.1
+  printing: ^5.15.1
+
+  # Product Sharing
+  share_plus: ^12.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Load all files inside the assets folder
+  assets:
+    - assets/

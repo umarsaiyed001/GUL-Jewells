@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "11198387030",
+    "project_id": "gul-jewels",
+    "storage_bucket": "gul-jewels.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:11198387030:android:7886b4cdb92e549541bcf7",
+        "android_client_info": {
+          "package_name": "com.example.jewellery_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCFx0GXntCIRbuTe1oJfS6HjD-KLQH9cUQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
